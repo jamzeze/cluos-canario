@@ -1,7 +1,5 @@
 # Endpoints publicos de saude (sem Authelia). Um por linha.
-https://cluos.online/api/public/status?scope=minimum
-https://sci.cluos.online/api/health
-https://aeo.cluos.online/health
-https://medframe.cluos.online/health
-https://mms.cluos.online/health
-https://porta.cluos.online/health
+# 20/12/2026: os 6 enderecos da CluOS sairam porque o legado foi deprecado
+# (cluos.online, sci, aeo, medframe, mms, porta). O check do servidor de casa
+# continua pelo secret CANARY_HOME_URL. Quando o Anuora tiver endereco novo na
+# KVM8, a saude dele entra aqui.
