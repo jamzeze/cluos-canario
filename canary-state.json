@@ -1,20 +1,7 @@
 {
-  "alerted": [
-    "https://aeo.cluos.online/health",
-    "https://cluos.online/api/public/status?scope=minimum",
-    "https://medframe.cluos.online/health",
-    "https://mms.cluos.online/health",
-    "https://porta.cluos.online/health",
-    "https://sci.cluos.online/api/health"
-  ],
-  "failures": {
-    "https://aeo.cluos.online/health": 2,
-    "https://cluos.online/api/public/status?scope=minimum": 2,
-    "https://medframe.cluos.online/health": 2,
-    "https://mms.cluos.online/health": 2,
-    "https://porta.cluos.online/health": 2,
-    "https://sci.cluos.online/api/health": 2
-  },
-  "last_commit": "2026-12-16T09:42:40.162620+00:00",
+  "alertas_ativos": [],
+  "alerted": [],
+  "failures": {},
+  "last_commit": "2026-12-20T14:05:44.846639+00:00",
   "recovery_pending": []
 }
