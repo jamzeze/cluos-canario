@@ -32,7 +32,7 @@ def parse_urls(text):
 
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k):
-        return None  # 3xx vira HTTPError: redirecionamento (ex.: login Authelia) = fora
+        return None  # 3xx vira HTTPError: redirecionamento (ex.: login do Cloudflare Access) = fora
 
 
 _opener = urllib.request.build_opener(_NoRedirect)
